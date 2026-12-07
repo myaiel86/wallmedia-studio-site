@@ -1,0 +1,30 @@
+WallMedia Studio — website (untuk URL Terms & Privacy di portal TikTok)
+========================================================================
+
+ISI PAKET
+- index.html               (halaman utama, link Privacy & Terms terlihat langsung)
+- privacy-policy.html      (Privacy Policy)
+- terms-of-service.html    (Terms of Service)
+
+CARA PUBLIKASI (gratis, via GitHub Pages)
+1. Di GitHub (akun myaiel86), buat repo PUBLIK baru bernama:
+   wallmedia-studio-site
+2. Upload ketiga file ini ke repo itu (Add file > Upload files).
+3. Di repo itu: Settings > Pages > Build and deployment > Source: pilih
+   "Deploy from a branch", Branch: main, Folder: / (root) > Save.
+4. Tunggu 1-2 menit. Situsmu aktif di:
+   https://myaiel86.github.io/wallmedia-studio-site/
+5. URL yang diisi ke portal TikTok:
+   Privacy Policy URL:
+   https://myaiel86.github.io/wallmedia-studio-site/privacy-policy.html
+   Terms of Service URL:
+   https://myaiel86.github.io/wallmedia-studio-site/terms-of-service.html
+
+CATATAN
+- Jangan isi URL di atas ke portal TikTok SEBELUM situsnya aktif (cek dulu
+  di browser, harus kebuka).
+- TikTok mewajibkan verifikasi URL untuk aplikasi yang dibuat setelah
+  9 Sep 2024. Kalau portal meminta kode/file verifikasi, kabari Amani —
+  file verifikasi tinggal ditambahkan ke repo ini.
+- Untuk tes sandbox, URL ini TIDAK wajib diisi sebelum review; yang wajib
+  sekarang hanya kalau form portal memaksa menyimpannya.
